@@ -1,0 +1,3 @@
+# Tarea 1 
+![](https://scontent.floh2-1.fna.fbcdn.net/v/t1.15752-9/74674500_559109914842456_3962763812016226304_n.png?_nc_cat=105&_nc_oc=AQm80mvHbxCD4pwyRaORmzqK1r5XwTdhGdRDXKCx00mqpGgNf4pdg6k3-gw1tH89xQNyfZrfRiQEpUKyWFTlzS7H&_nc_ht=scontent.floh2-1.fna&oh=15456f238630c20ad51826b45dc34316&oe=5E1ECF32)
+![](https://scontent.floh2-1.fna.fbcdn.net/v/t1.15752-9/74829585_401004544122844_8918427640851857408_n.png?_nc_cat=104&_nc_oc=AQlGDXCOHxOSLDhh3UdnT6b3fzKeGEA03YqmN0WUjLpptCXm4YmgwqL3l_NB_axljJUx7P-XFCHxdpaL7syp25HS&_nc_ht=scontent.floh2-1.fna&oh=ff73a712e93123996a78c79198c20a5b&oe=5E61D1F8)
